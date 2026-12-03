@@ -11,6 +11,26 @@ from xml.sax.saxutils import escape
 
 repo, base = sys.argv[1], sys.argv[2].rstrip("/")
 eps = json.load(open(os.path.join(repo, "episodes.json"), encoding="utf-8"))
+
+# Les épisodes de veille quotidienne (fichiers AAAA-MM-JJ.mp3) sont supprimés
+# au bout de 7 jours ; les épisodes du cours (cours-XX.mp3) sont conservés.
+KEEP_DAYS = 7
+today = datetime.now(timezone.utc).date()
+kept = []
+for e in eps:
+    is_daily = not e["file"].startswith("cours-")
+    age = (today - datetime.fromisoformat(e["date"]).date()).days
+    if is_daily and age >= KEEP_DAYS:
+        path = os.path.join(repo, "episodes", e["file"])
+        if os.path.exists(path):
+            os.remove(path)
+        print(f"supprimé : {e['file']} ({age} jours)")
+    else:
+        kept.append(e)
+if len(kept) != len(eps):
+    json.dump(kept, open(os.path.join(repo, "episodes.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+eps = kept
 eps.sort(key=lambda e: e["date"], reverse=True)
 
 def duration(path):
