@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Neurones &amp; Café</title>
+    <link>https://butarebu.github.io/neurones-et-cafe/</link>
+    <atom:link href="https://butarebu.github.io/neurones-et-cafe/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>fr-fr</language>
+    <description>La veille IA du matin : Google Gemini et Workspace d'abord, les concurrents ensuite, un terme du jour et un angle gouvernance. Podcast privé.</description>
+    <itunes:subtitle>La veille IA du matin</itunes:subtitle>
+    <itunes:author>Neurones &amp; Café</itunes:author>
+    <itunes:image href="https://butarebu.github.io/neurones-et-cafe/cover.jpg"/>
+    <image><url>https://butarebu.github.io/neurones-et-cafe/cover.jpg</url><title>Neurones &amp; Café</title><link>https://butarebu.github.io/neurones-et-cafe/</link></image>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>3 décembre : Google ouvre Workspace aux agents IA</title>
+      <description>MCP et CLI Workspace en disponibilité générale, Gemini activé par défaut dans Gmail, Tech Mahindra et Gemini Enterprise, AWS Quick, Copilot sans Microsoft 365, le terme MCP et le nouveau calendrier de l'AI Act.</description>
+      <itunes:summary>MCP et CLI Workspace en disponibilité générale, Gemini activé par défaut dans Gmail, Tech Mahindra et Gemini Enterprise, AWS Quick, Copilot sans Microsoft 365, le terme MCP et le nouveau calendrier de l'AI Act.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-03.mp3" length="772334" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>2:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
