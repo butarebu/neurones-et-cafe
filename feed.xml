@@ -23,5 +23,105 @@
       <itunes:duration>2:07</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Cours 10/10 : Le lexique de l'expert et le mot de la fin</title>
+      <description>Le cours pour devenir un crack de l'IA, module 10 sur 10 : Le lexique de l'expert et le mot de la fin.</description>
+      <itunes:summary>Le cours pour devenir un crack de l'IA, module 10 sur 10 : Le lexique de l'expert et le mot de la fin.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-10.mp3" length="557280" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-10</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cours 9/10 : Ton plan de progression sur 90 jours</title>
+      <description>Le cours pour devenir un crack de l'IA, module 9 sur 10 : Ton plan de progression sur 90 jours.</description>
+      <itunes:summary>Le cours pour devenir un crack de l'IA, module 9 sur 10 : Ton plan de progression sur 90 jours.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-09.mp3" length="610272" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-09</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cours 8/10 : Faire adopter l'IA : la conduite du changement</title>
+      <description>Le cours pour devenir un crack de l'IA, module 8 sur 10 : Faire adopter l'IA : la conduite du changement.</description>
+      <itunes:summary>Le cours pour devenir un crack de l'IA, module 8 sur 10 : Faire adopter l'IA : la conduite du changement.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-08.mp3" length="517824" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-08</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cours 7/10 : Données, confidentialité et réglementation</title>
+      <description>Le cours pour devenir un crack de l'IA, module 7 sur 10 : Données, confidentialité et réglementation.</description>
+      <itunes:summary>Le cours pour devenir un crack de l'IA, module 7 sur 10 : Données, confidentialité et réglementation.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-07.mp3" length="658944" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-07</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cours 6/10 : Trouver et choisir les bons cas d'usage</title>
+      <description>Le cours pour devenir un crack de l'IA, module 6 sur 10 : Trouver et choisir les bons cas d'usage.</description>
+      <itunes:summary>Le cours pour devenir un crack de l'IA, module 6 sur 10 : Trouver et choisir les bons cas d'usage.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-06.mp3" length="600192" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-06</guid>
+      <pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cours 5/10 : Panorama des outils et des notions techniques</title>
+      <description>Le cours pour devenir un crack de l'IA, module 5 sur 10 : Panorama des outils et des notions techniques.</description>
+      <itunes:summary>Le cours pour devenir un crack de l'IA, module 5 sur 10 : Panorama des outils et des notions techniques.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-05.mp3" length="889632" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-05</guid>
+      <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>2:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cours 4/10 : L'art de bien demander : le prompting</title>
+      <description>Le cours pour devenir un crack de l'IA, module 4 sur 10 : L'art de bien demander : le prompting.</description>
+      <itunes:summary>Le cours pour devenir un crack de l'IA, module 4 sur 10 : L'art de bien demander : le prompting.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-04.mp3" length="653760" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-04</guid>
+      <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cours 3/10 : Les limites, et pourquoi elles comptent</title>
+      <description>Le cours pour devenir un crack de l'IA, module 3 sur 10 : Les limites, et pourquoi elles comptent.</description>
+      <itunes:summary>Le cours pour devenir un crack de l'IA, module 3 sur 10 : Les limites, et pourquoi elles comptent.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-03.mp3" length="645120" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-03</guid>
+      <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cours 2/10 : Comment fonctionne un modèle de langage</title>
+      <description>Le cours pour devenir un crack de l'IA, module 2 sur 10 : Comment fonctionne un modèle de langage.</description>
+      <itunes:summary>Le cours pour devenir un crack de l'IA, module 2 sur 10 : Comment fonctionne un modèle de langage.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-02.mp3" length="669744" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-02</guid>
+      <pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cours 1/10 : C'est quoi, l'intelligence artificielle ?</title>
+      <description>Le cours pour devenir un crack de l'IA, module 1 sur 10 : C'est quoi, l'intelligence artificielle ?.</description>
+      <itunes:summary>Le cours pour devenir un crack de l'IA, module 1 sur 10 : C'est quoi, l'intelligence artificielle ?.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-01.mp3" length="729936" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-01</guid>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>2:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>

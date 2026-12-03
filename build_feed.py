@@ -29,7 +29,7 @@ for e in eps:
       <description>{escape(e['summary'])}</description>
       <itunes:summary>{escape(e['summary'])}</itunes:summary>
       <enclosure url="{url}" length="{os.path.getsize(path)}" type="audio/mpeg"/>
-      <guid isPermaLink="false">neurones-et-cafe-{e['date']}</guid>
+      <guid isPermaLink="false">neurones-et-cafe-{os.path.splitext(e["file"])[0]}</guid>
       <pubDate>{format_datetime(d)}</pubDate>
       <itunes:duration>{duration(path)}</itunes:duration>
       <itunes:explicit>false</itunes:explicit>

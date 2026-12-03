@@ -1,3 +1,68 @@
 [
-  {"file": "2026-12-03.mp3", "date": "2026-12-03", "title": "3 décembre : Google ouvre Workspace aux agents IA", "summary": "MCP et CLI Workspace en disponibilité générale, Gemini activé par défaut dans Gmail, Tech Mahindra et Gemini Enterprise, AWS Quick, Copilot sans Microsoft 365, le terme MCP et le nouveau calendrier de l'AI Act."}
+ {
+  "file": "2026-12-03.mp3",
+  "date": "2026-12-03",
+  "title": "3 décembre : Google ouvre Workspace aux agents IA",
+  "summary": "MCP et CLI Workspace en disponibilité générale, Gemini activé par défaut dans Gmail, Tech Mahindra et Gemini Enterprise, AWS Quick, Copilot sans Microsoft 365, le terme MCP et le nouveau calendrier de l'AI Act."
+ },
+ {
+  "file": "cours-01.mp3",
+  "date": "2026-11-23",
+  "title": "Cours 1/10 : C'est quoi, l'intelligence artificielle ?",
+  "summary": "Le cours pour devenir un crack de l'IA, module 1 sur 10 : C'est quoi, l'intelligence artificielle ?."
+ },
+ {
+  "file": "cours-02.mp3",
+  "date": "2026-11-24",
+  "title": "Cours 2/10 : Comment fonctionne un modèle de langage",
+  "summary": "Le cours pour devenir un crack de l'IA, module 2 sur 10 : Comment fonctionne un modèle de langage."
+ },
+ {
+  "file": "cours-03.mp3",
+  "date": "2026-11-25",
+  "title": "Cours 3/10 : Les limites, et pourquoi elles comptent",
+  "summary": "Le cours pour devenir un crack de l'IA, module 3 sur 10 : Les limites, et pourquoi elles comptent."
+ },
+ {
+  "file": "cours-04.mp3",
+  "date": "2026-11-26",
+  "title": "Cours 4/10 : L'art de bien demander : le prompting",
+  "summary": "Le cours pour devenir un crack de l'IA, module 4 sur 10 : L'art de bien demander : le prompting."
+ },
+ {
+  "file": "cours-05.mp3",
+  "date": "2026-11-27",
+  "title": "Cours 5/10 : Panorama des outils et des notions techniques",
+  "summary": "Le cours pour devenir un crack de l'IA, module 5 sur 10 : Panorama des outils et des notions techniques."
+ },
+ {
+  "file": "cours-06.mp3",
+  "date": "2026-11-28",
+  "title": "Cours 6/10 : Trouver et choisir les bons cas d'usage",
+  "summary": "Le cours pour devenir un crack de l'IA, module 6 sur 10 : Trouver et choisir les bons cas d'usage."
+ },
+ {
+  "file": "cours-07.mp3",
+  "date": "2026-11-29",
+  "title": "Cours 7/10 : Données, confidentialité et réglementation",
+  "summary": "Le cours pour devenir un crack de l'IA, module 7 sur 10 : Données, confidentialité et réglementation."
+ },
+ {
+  "file": "cours-08.mp3",
+  "date": "2026-11-30",
+  "title": "Cours 8/10 : Faire adopter l'IA : la conduite du changement",
+  "summary": "Le cours pour devenir un crack de l'IA, module 8 sur 10 : Faire adopter l'IA : la conduite du changement."
+ },
+ {
+  "file": "cours-09.mp3",
+  "date": "2026-12-01",
+  "title": "Cours 9/10 : Ton plan de progression sur 90 jours",
+  "summary": "Le cours pour devenir un crack de l'IA, module 9 sur 10 : Ton plan de progression sur 90 jours."
+ },
+ {
+  "file": "cours-10.mp3",
+  "date": "2026-12-02",
+  "title": "Cours 10/10 : Le lexique de l'expert et le mot de la fin",
+  "summary": "Le cours pour devenir un crack de l'IA, module 10 sur 10 : Le lexique de l'expert et le mot de la fin."
+ }
 ]
