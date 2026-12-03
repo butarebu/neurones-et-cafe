@@ -69,12 +69,14 @@
   "file": "cours-formation-terraform.mp3",
   "date": "2026-12-03",
   "title": "Prépa formation : Premiers pas avec Terraform pour Google Cloud",
-  "summary": "Préparer la formation Terraform pour Google Cloud : infrastructure en tant que code, langage HCL, commandes, variables, modules, état distant, pièges et questions au formateur."
+  "summary": "Préparer la formation Terraform pour Google Cloud : infrastructure en tant que code, langage HCL, commandes, variables, modules, état distant, pièges et questions au formateur.",
+  "published": "2026-12-03T12:21:00"
  },
  {
   "file": "cours-formation-data.mp3",
   "date": "2026-12-03",
   "title": "Prépa formation : Introduction à l'analyse de données sur Google Cloud",
-  "summary": "Préparer la formation analyse de données : cycle de vie de la donnée, BigQuery, SQL, BigLake, Gemini dans BigQuery, Looker et Looker Studio, pièges et questions au formateur."
+  "summary": "Préparer la formation analyse de données : cycle de vie de la donnée, BigQuery, SQL, BigLake, Gemini dans BigQuery, Looker et Looker Studio, pièges et questions au formateur.",
+  "published": "2026-12-03T12:20:00"
  }
 ]

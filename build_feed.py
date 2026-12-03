@@ -31,7 +31,7 @@ if len(kept) != len(eps):
     json.dump(kept, open(os.path.join(repo, "episodes.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
 eps = kept
-eps.sort(key=lambda e: e["date"], reverse=True)
+eps.sort(key=lambda e: e.get("published", e["date"] + "T08:00:00"), reverse=True)
 
 def duration(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
@@ -42,7 +42,7 @@ def duration(path):
 items = []
 for e in eps:
     path = os.path.join(repo, "episodes", e["file"])
-    d = datetime.fromisoformat(e["date"]).replace(hour=8, tzinfo=timezone.utc)
+    d = datetime.fromisoformat(e.get("published", e["date"] + "T08:00:00")).replace(tzinfo=timezone.utc)
     url = f"{base}/episodes/{e['file']}"
     items.append(f"""    <item>
       <title>{escape(e['title'])}</title>
