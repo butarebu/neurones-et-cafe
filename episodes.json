@@ -64,5 +64,17 @@
   "date": "2026-12-02",
   "title": "Cours 10/10 : Le lexique de l'expert et le mot de la fin",
   "summary": "Le cours pour devenir un crack de l'IA, module 10 sur 10 : Le lexique de l'expert et le mot de la fin."
+ },
+ {
+  "file": "cours-formation-terraform.mp3",
+  "date": "2026-12-03",
+  "title": "Prépa formation : Premiers pas avec Terraform pour Google Cloud",
+  "summary": "Préparer la formation Terraform pour Google Cloud : infrastructure en tant que code, langage HCL, commandes, variables, modules, état distant, pièges et questions au formateur."
+ },
+ {
+  "file": "cours-formation-data.mp3",
+  "date": "2026-12-03",
+  "title": "Prépa formation : Introduction à l'analyse de données sur Google Cloud",
+  "summary": "Préparer la formation analyse de données : cycle de vie de la donnée, BigQuery, SQL, BigLake, Gemini dans BigQuery, Looker et Looker Studio, pièges et questions au formateur."
  }
 ]

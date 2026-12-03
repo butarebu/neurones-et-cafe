@@ -24,6 +24,26 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>Prépa formation : Premiers pas avec Terraform pour Google Cloud</title>
+      <description>Préparer la formation Terraform pour Google Cloud : infrastructure en tant que code, langage HCL, commandes, variables, modules, état distant, pièges et questions au formateur.</description>
+      <itunes:summary>Préparer la formation Terraform pour Google Cloud : infrastructure en tant que code, langage HCL, commandes, variables, modules, état distant, pièges et questions au formateur.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-formation-terraform.mp3" length="8421120" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-formation-terraform</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>23:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Prépa formation : Introduction à l'analyse de données sur Google Cloud</title>
+      <description>Préparer la formation analyse de données : cycle de vie de la donnée, BigQuery, SQL, BigLake, Gemini dans BigQuery, Looker et Looker Studio, pièges et questions au formateur.</description>
+      <itunes:summary>Préparer la formation analyse de données : cycle de vie de la donnée, BigQuery, SQL, BigLake, Gemini dans BigQuery, Looker et Looker Studio, pièges et questions au formateur.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/cours-formation-data.mp3" length="7395120" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-cours-formation-data</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>20:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cours 10/10 : Le lexique de l'expert et le mot de la fin</title>
       <description>Le cours pour devenir un crack de l'IA, module 10 sur 10 : Le lexique de l'expert et le mot de la fin.</description>
       <itunes:summary>Le cours pour devenir un crack de l'IA, module 10 sur 10 : Le lexique de l'expert et le mot de la fin.</itunes:summary>
