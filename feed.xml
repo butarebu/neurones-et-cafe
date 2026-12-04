@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>4 décembre : Gemini réécrit tes slides, Meet traduit en direct</title>
+      <description>Workspace Drops de décembre, traduction Meet avec Gemini 4, re:Invent et la gouvernance des agents, essais gratuits ChatGPT Enterprise, l'identité d'agent et le shadow AI.</description>
+      <itunes:summary>Workspace Drops de décembre, traduction Meet avec Gemini 4, re:Invent et la gouvernance des agents, essais gratuits ChatGPT Enterprise, l'identité d'agent et le shadow AI.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-04.mp3" length="704160" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Prépa formation : Premiers pas avec Terraform pour Google Cloud</title>
       <description>Préparer la formation Terraform pour Google Cloud : infrastructure en tant que code, langage HCL, commandes, variables, modules, état distant, pièges et questions au formateur.</description>
       <itunes:summary>Préparer la formation Terraform pour Google Cloud : infrastructure en tant que code, langage HCL, commandes, variables, modules, état distant, pièges et questions au formateur.</itunes:summary>

@@ -78,5 +78,11 @@
   "title": "Prépa formation : Introduction à l'analyse de données sur Google Cloud",
   "summary": "Préparer la formation analyse de données : cycle de vie de la donnée, BigQuery, SQL, BigLake, Gemini dans BigQuery, Looker et Looker Studio, pièges et questions au formateur.",
   "published": "2026-12-03T12:20:00"
+ },
+ {
+  "file": "2026-12-04.mp3",
+  "date": "2026-12-04",
+  "title": "4 décembre : Gemini réécrit tes slides, Meet traduit en direct",
+  "summary": "Workspace Drops de décembre, traduction Meet avec Gemini 4, re:Invent et la gouvernance des agents, essais gratuits ChatGPT Enterprise, l'identité d'agent et le shadow AI."
  }
 ]
