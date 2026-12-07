@@ -84,5 +84,11 @@
   "date": "2026-12-04",
   "title": "4 décembre : Gemini réécrit tes slides, Meet traduit en direct",
   "summary": "Workspace Drops de décembre, traduction Meet avec Gemini 4, re:Invent et la gouvernance des agents, essais gratuits ChatGPT Enterprise, l'identité d'agent et le shadow AI."
+ },
+ {
+  "file": "2026-12-07.mp3",
+  "date": "2026-12-07",
+  "title": "7 décembre : Gemini Enterprise se branche sur Notion, l'IA activée par défaut",
+  "summary": "Connecteurs tiers GA dans Gemini Enterprise, fin de Code Assist inclus en mars 2027, récap Workspace, Claude par défaut dans Copilot le 9 décembre, l'ancrage et l'article 50 de l'AI Act."
  }
 ]
