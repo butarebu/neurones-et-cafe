@@ -90,5 +90,11 @@
   "date": "2026-12-07",
   "title": "7 décembre : Gemini Enterprise se branche sur Notion, l'IA activée par défaut",
   "summary": "Connecteurs tiers GA dans Gemini Enterprise, fin de Code Assist inclus en mars 2027, récap Workspace, Claude par défaut dans Copilot le 9 décembre, l'ancrage et l'article 50 de l'AI Act."
+ },
+ {
+  "file": "2026-12-08.mp3",
+  "date": "2026-12-08",
+  "title": "8 décembre : souveraineté, chiffrement et données que l'IA peut voir",
+  "summary": "Journée calme : AWS amène Claude et OpenAI chez les clients, alerte crypto d'Anthropic et OpenAI, le chiffrement côté client et trois niveaux de données pour Gemini."
  }
 ]

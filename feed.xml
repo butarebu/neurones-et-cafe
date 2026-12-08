@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>8 décembre : souveraineté, chiffrement et données que l'IA peut voir</title>
+      <description>Journée calme : AWS amène Claude et OpenAI chez les clients, alerte crypto d'Anthropic et OpenAI, le chiffrement côté client et trois niveaux de données pour Gemini.</description>
+      <itunes:summary>Journée calme : AWS amène Claude et OpenAI chez les clients, alerte crypto d'Anthropic et OpenAI, le chiffrement côté client et trois niveaux de données pour Gemini.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-08.mp3" length="648432" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>7 décembre : Gemini Enterprise se branche sur Notion, l'IA activée par défaut</title>
       <description>Connecteurs tiers GA dans Gemini Enterprise, fin de Code Assist inclus en mars 2027, récap Workspace, Claude par défaut dans Copilot le 9 décembre, l'ancrage et l'article 50 de l'AI Act.</description>
       <itunes:summary>Connecteurs tiers GA dans Gemini Enterprise, fin de Code Assist inclus en mars 2027, récap Workspace, Claude par défaut dans Copilot le 9 décembre, l'ancrage et l'article 50 de l'AI Act.</itunes:summary>
