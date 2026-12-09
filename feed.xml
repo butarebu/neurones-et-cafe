@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>9 décembre : Meet prend des notes en 25 langues</title>
+      <description>Prise de notes Meet en 25 langues, Google Pics passe à Nano Banana 3, Claude activé par défaut dans Copilot, le terme Rapid et Scheduled Release, et la gouvernance des comptes rendus automatiques.</description>
+      <itunes:summary>Prise de notes Meet en 25 langues, Google Pics passe à Nano Banana 3, Claude activé par défaut dans Copilot, le terme Rapid et Scheduled Release, et la gouvernance des comptes rendus automatiques.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-09.mp3" length="670320" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>8 décembre : souveraineté, chiffrement et données que l'IA peut voir</title>
       <description>Journée calme : AWS amène Claude et OpenAI chez les clients, alerte crypto d'Anthropic et OpenAI, le chiffrement côté client et trois niveaux de données pour Gemini.</description>
       <itunes:summary>Journée calme : AWS amène Claude et OpenAI chez les clients, alerte crypto d'Anthropic et OpenAI, le chiffrement côté client et trois niveaux de données pour Gemini.</itunes:summary>
