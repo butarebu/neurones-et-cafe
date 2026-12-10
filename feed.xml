@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>10 décembre : mesurer l'adoption de Gemini</title>
+      <description>L'usage de Gemini Notebook arrive dans les rapports Gemini de la console, le terme utilisateur actif, et comment mesurer l'adoption sans surveiller les salariés.</description>
+      <itunes:summary>L'usage de Gemini Notebook arrive dans les rapports Gemini de la console, le terme utilisateur actif, et comment mesurer l'adoption sans surveiller les salariés.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-10.mp3" length="640800" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>9 décembre : Meet prend des notes en 25 langues</title>
       <description>Prise de notes Meet en 25 langues, Google Pics passe à Nano Banana 3, Claude activé par défaut dans Copilot, le terme Rapid et Scheduled Release, et la gouvernance des comptes rendus automatiques.</description>
       <itunes:summary>Prise de notes Meet en 25 langues, Google Pics passe à Nano Banana 3, Claude activé par défaut dans Copilot, le terme Rapid et Scheduled Release, et la gouvernance des comptes rendus automatiques.</itunes:summary>
@@ -71,16 +81,6 @@
       <guid isPermaLink="false">neurones-et-cafe-cours-formation-data</guid>
       <pubDate>Thu, 03 Dec 2026 12:20:00 +0000</pubDate>
       <itunes:duration>20:32</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>3 décembre : Google ouvre Workspace aux agents IA</title>
-      <description>MCP et CLI Workspace en disponibilité générale, Gemini activé par défaut dans Gmail, Tech Mahindra et Gemini Enterprise, AWS Quick, Copilot sans Microsoft 365, le terme MCP et le nouveau calendrier de l'AI Act.</description>
-      <itunes:summary>MCP et CLI Workspace en disponibilité générale, Gemini activé par défaut dans Gmail, Tech Mahindra et Gemini Enterprise, AWS Quick, Copilot sans Microsoft 365, le terme MCP et le nouveau calendrier de l'AI Act.</itunes:summary>
-      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-03.mp3" length="772334" type="audio/mpeg"/>
-      <guid isPermaLink="false">neurones-et-cafe-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
-      <itunes:duration>2:07</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
