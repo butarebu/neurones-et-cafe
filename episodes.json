@@ -74,12 +74,6 @@
   "published": "2026-12-03T12:20:00"
  },
  {
-  "file": "2026-12-04.mp3",
-  "date": "2026-12-04",
-  "title": "4 décembre : Gemini réécrit tes slides, Meet traduit en direct",
-  "summary": "Workspace Drops de décembre, traduction Meet avec Gemini 4, re:Invent et la gouvernance des agents, essais gratuits ChatGPT Enterprise, l'identité d'agent et le shadow AI."
- },
- {
   "file": "2026-12-07.mp3",
   "date": "2026-12-07",
   "title": "7 décembre : Gemini Enterprise se branche sur Notion, l'IA activée par défaut",
@@ -102,5 +96,11 @@
   "date": "2026-12-10",
   "title": "10 décembre : mesurer l'adoption de Gemini",
   "summary": "L'usage de Gemini Notebook arrive dans les rapports Gemini de la console, le terme utilisateur actif, et comment mesurer l'adoption sans surveiller les salariés."
+ },
+ {
+  "file": "2026-12-11.mp3",
+  "date": "2026-12-11",
+  "title": "11 décembre : les plugins débarquent dans Gemini",
+  "summary": "Plugins dans l'application Gemini sans contrôle admin dédié, drives partagés à un million d'éléments, fichiers HTML dans Drive et Sites, et comment encadrer les intégrations activées par les utilisateurs."
  }
 ]

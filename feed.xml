@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>11 décembre : les plugins débarquent dans Gemini</title>
+      <description>Plugins dans l'application Gemini sans contrôle admin dédié, drives partagés à un million d'éléments, fichiers HTML dans Drive et Sites, et comment encadrer les intégrations activées par les utilisateurs.</description>
+      <itunes:summary>Plugins dans l'application Gemini sans contrôle admin dédié, drives partagés à un million d'éléments, fichiers HTML dans Drive et Sites, et comment encadrer les intégrations activées par les utilisateurs.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-11.mp3" length="720288" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>2:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>10 décembre : mesurer l'adoption de Gemini</title>
       <description>L'usage de Gemini Notebook arrive dans les rapports Gemini de la console, le terme utilisateur actif, et comment mesurer l'adoption sans surveiller les salariés.</description>
       <itunes:summary>L'usage de Gemini Notebook arrive dans les rapports Gemini de la console, le terme utilisateur actif, et comment mesurer l'adoption sans surveiller les salariés.</itunes:summary>
@@ -51,16 +61,6 @@
       <guid isPermaLink="false">neurones-et-cafe-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
       <itunes:duration>1:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>4 décembre : Gemini réécrit tes slides, Meet traduit en direct</title>
-      <description>Workspace Drops de décembre, traduction Meet avec Gemini 4, re:Invent et la gouvernance des agents, essais gratuits ChatGPT Enterprise, l'identité d'agent et le shadow AI.</description>
-      <itunes:summary>Workspace Drops de décembre, traduction Meet avec Gemini 4, re:Invent et la gouvernance des agents, essais gratuits ChatGPT Enterprise, l'identité d'agent et le shadow AI.</itunes:summary>
-      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-04.mp3" length="704160" type="audio/mpeg"/>
-      <guid isPermaLink="false">neurones-et-cafe-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-      <itunes:duration>1:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
