@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>14 décembre : le Gemini agent et ses minis</title>
+      <description>Lancement mondial du Gemini agent, agents d'équipe avec leur propre compte, Claude et OpenAI au choix de l'admin, le registre d'agents et trois règles avant l'arrivée des minis.</description>
+      <itunes:summary>Lancement mondial du Gemini agent, agents d'équipe avec leur propre compte, Claude et OpenAI au choix de l'admin, le registre d'agents et trois règles avant l'arrivée des minis.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-14.mp3" length="694080" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>11 décembre : les plugins débarquent dans Gemini</title>
       <description>Plugins dans l'application Gemini sans contrôle admin dédié, drives partagés à un million d'éléments, fichiers HTML dans Drive et Sites, et comment encadrer les intégrations activées par les utilisateurs.</description>
       <itunes:summary>Plugins dans l'application Gemini sans contrôle admin dédié, drives partagés à un million d'éléments, fichiers HTML dans Drive et Sites, et comment encadrer les intégrations activées par les utilisateurs.</itunes:summary>
@@ -51,16 +61,6 @@
       <guid isPermaLink="false">neurones-et-cafe-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
       <itunes:duration>1:48</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>7 décembre : Gemini Enterprise se branche sur Notion, l'IA activée par défaut</title>
-      <description>Connecteurs tiers GA dans Gemini Enterprise, fin de Code Assist inclus en mars 2027, récap Workspace, Claude par défaut dans Copilot le 9 décembre, l'ancrage et l'article 50 de l'AI Act.</description>
-      <itunes:summary>Connecteurs tiers GA dans Gemini Enterprise, fin de Code Assist inclus en mars 2027, récap Workspace, Claude par défaut dans Copilot le 9 décembre, l'ancrage et l'article 50 de l'AI Act.</itunes:summary>
-      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-07.mp3" length="667728" type="audio/mpeg"/>
-      <guid isPermaLink="false">neurones-et-cafe-2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-      <itunes:duration>1:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
