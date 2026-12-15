@@ -74,12 +74,6 @@
   "published": "2026-12-03T12:20:00"
  },
  {
-  "file": "2026-12-08.mp3",
-  "date": "2026-12-08",
-  "title": "8 décembre : souveraineté, chiffrement et données que l'IA peut voir",
-  "summary": "Journée calme : AWS amène Claude et OpenAI chez les clients, alerte crypto d'Anthropic et OpenAI, le chiffrement côté client et trois niveaux de données pour Gemini."
- },
- {
   "file": "2026-12-09.mp3",
   "date": "2026-12-09",
   "title": "9 décembre : Meet prend des notes en 25 langues",
@@ -102,5 +96,11 @@
   "date": "2026-12-14",
   "title": "14 décembre : le Gemini agent et ses minis",
   "summary": "Lancement mondial du Gemini agent, agents d'équipe avec leur propre compte, Claude et OpenAI au choix de l'admin, le registre d'agents et trois règles avant l'arrivée des minis."
+ },
+ {
+  "file": "2026-12-15.mp3",
+  "date": "2026-12-15",
+  "title": "15 décembre : tester un agent avant de le lâcher",
+  "summary": "Évaluation d'agents en bac à sable sur la plateforme Google, les échéances de la semaine, le terme eval et une porte de validation avant la mise en production."
  }
 ]

@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>15 décembre : tester un agent avant de le lâcher</title>
+      <description>Évaluation d'agents en bac à sable sur la plateforme Google, les échéances de la semaine, le terme eval et une porte de validation avant la mise en production.</description>
+      <itunes:summary>Évaluation d'agents en bac à sable sur la plateforme Google, les échéances de la semaine, le terme eval et une porte de validation avant la mise en production.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-15.mp3" length="664128" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>14 décembre : le Gemini agent et ses minis</title>
       <description>Lancement mondial du Gemini agent, agents d'équipe avec leur propre compte, Claude et OpenAI au choix de l'admin, le registre d'agents et trois règles avant l'arrivée des minis.</description>
       <itunes:summary>Lancement mondial du Gemini agent, agents d'équipe avec leur propre compte, Claude et OpenAI au choix de l'admin, le registre d'agents et trois règles avant l'arrivée des minis.</itunes:summary>
@@ -51,16 +61,6 @@
       <guid isPermaLink="false">neurones-et-cafe-2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
       <itunes:duration>1:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>8 décembre : souveraineté, chiffrement et données que l'IA peut voir</title>
-      <description>Journée calme : AWS amène Claude et OpenAI chez les clients, alerte crypto d'Anthropic et OpenAI, le chiffrement côté client et trois niveaux de données pour Gemini.</description>
-      <itunes:summary>Journée calme : AWS amène Claude et OpenAI chez les clients, alerte crypto d'Anthropic et OpenAI, le chiffrement côté client et trois niveaux de données pour Gemini.</itunes:summary>
-      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-08.mp3" length="648432" type="audio/mpeg"/>
-      <guid isPermaLink="false">neurones-et-cafe-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
-      <itunes:duration>1:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
