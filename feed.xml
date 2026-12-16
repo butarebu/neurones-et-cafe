@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>16 décembre : Antigravity activé par défaut</title>
+      <description>Antigravity arrive sur les comptes Workspace avec accès activé par défaut, validation étape par étape dans Workspace Studio, hub de découverte IA et le développement agentique.</description>
+      <itunes:summary>Antigravity arrive sur les comptes Workspace avec accès activé par défaut, validation étape par étape dans Workspace Studio, hub de découverte IA et le développement agentique.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-16.mp3" length="698832" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>15 décembre : tester un agent avant de le lâcher</title>
       <description>Évaluation d'agents en bac à sable sur la plateforme Google, les échéances de la semaine, le terme eval et une porte de validation avant la mise en production.</description>
       <itunes:summary>Évaluation d'agents en bac à sable sur la plateforme Google, les échéances de la semaine, le terme eval et une porte de validation avant la mise en production.</itunes:summary>
@@ -51,16 +61,6 @@
       <guid isPermaLink="false">neurones-et-cafe-2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
       <itunes:duration>1:46</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>9 décembre : Meet prend des notes en 25 langues</title>
-      <description>Prise de notes Meet en 25 langues, Google Pics passe à Nano Banana 3, Claude activé par défaut dans Copilot, le terme Rapid et Scheduled Release, et la gouvernance des comptes rendus automatiques.</description>
-      <itunes:summary>Prise de notes Meet en 25 langues, Google Pics passe à Nano Banana 3, Claude activé par défaut dans Copilot, le terme Rapid et Scheduled Release, et la gouvernance des comptes rendus automatiques.</itunes:summary>
-      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-09.mp3" length="670320" type="audio/mpeg"/>
-      <guid isPermaLink="false">neurones-et-cafe-2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-      <itunes:duration>1:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
