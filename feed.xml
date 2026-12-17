@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>17 décembre : à toi d'activer le Gemini agent</title>
+      <description>Le Gemini agent arrive en opt-in pour les forfaits Business, agents en streaming dans Chat, GPT-6.3 Astra chez OpenAI, la passerelle d'agents et les conditions à poser avant d'activer.</description>
+      <itunes:summary>Le Gemini agent arrive en opt-in pour les forfaits Business, agents en streaming dans Chat, GPT-6.3 Astra chez OpenAI, la passerelle d'agents et les conditions à poser avant d'activer.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-17.mp3" length="700272" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>16 décembre : Antigravity activé par défaut</title>
       <description>Antigravity arrive sur les comptes Workspace avec accès activé par défaut, validation étape par étape dans Workspace Studio, hub de découverte IA et le développement agentique.</description>
       <itunes:summary>Antigravity arrive sur les comptes Workspace avec accès activé par défaut, validation étape par étape dans Workspace Studio, hub de découverte IA et le développement agentique.</itunes:summary>
@@ -51,16 +61,6 @@
       <guid isPermaLink="false">neurones-et-cafe-2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
       <itunes:duration>2:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>10 décembre : mesurer l'adoption de Gemini</title>
-      <description>L'usage de Gemini Notebook arrive dans les rapports Gemini de la console, le terme utilisateur actif, et comment mesurer l'adoption sans surveiller les salariés.</description>
-      <itunes:summary>L'usage de Gemini Notebook arrive dans les rapports Gemini de la console, le terme utilisateur actif, et comment mesurer l'adoption sans surveiller les salariés.</itunes:summary>
-      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-10.mp3" length="640800" type="audio/mpeg"/>
-      <guid isPermaLink="false">neurones-et-cafe-2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
-      <itunes:duration>1:46</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
