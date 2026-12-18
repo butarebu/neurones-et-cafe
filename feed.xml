@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>18 décembre : tes journaux d'audit vers le SIEM</title>
+      <description>Export des journaux d'audit Workspace vers Cloud Logging en Enterprise Standard, Vids à partir d'un Doc, Markdown sur mobile, le terme SIEM et la traçabilité de l'IA.</description>
+      <itunes:summary>Export des journaux d'audit Workspace vers Cloud Logging en Enterprise Standard, Vids à partir d'un Doc, Markdown sur mobile, le terme SIEM et la traçabilité de l'IA.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-18.mp3" length="714384" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>17 décembre : à toi d'activer le Gemini agent</title>
       <description>Le Gemini agent arrive en opt-in pour les forfaits Business, agents en streaming dans Chat, GPT-6.3 Astra chez OpenAI, la passerelle d'agents et les conditions à poser avant d'activer.</description>
       <itunes:summary>Le Gemini agent arrive en opt-in pour les forfaits Business, agents en streaming dans Chat, GPT-6.3 Astra chez OpenAI, la passerelle d'agents et les conditions à poser avant d'activer.</itunes:summary>
@@ -51,16 +61,6 @@
       <guid isPermaLink="false">neurones-et-cafe-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
       <itunes:duration>1:55</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>11 décembre : les plugins débarquent dans Gemini</title>
-      <description>Plugins dans l'application Gemini sans contrôle admin dédié, drives partagés à un million d'éléments, fichiers HTML dans Drive et Sites, et comment encadrer les intégrations activées par les utilisateurs.</description>
-      <itunes:summary>Plugins dans l'application Gemini sans contrôle admin dédié, drives partagés à un million d'éléments, fichiers HTML dans Drive et Sites, et comment encadrer les intégrations activées par les utilisateurs.</itunes:summary>
-      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-11.mp3" length="720288" type="audio/mpeg"/>
-      <guid isPermaLink="false">neurones-et-cafe-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-      <itunes:duration>2:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>

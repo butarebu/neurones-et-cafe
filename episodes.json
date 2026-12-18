@@ -74,12 +74,6 @@
   "published": "2026-12-03T12:20:00"
  },
  {
-  "file": "2026-12-11.mp3",
-  "date": "2026-12-11",
-  "title": "11 décembre : les plugins débarquent dans Gemini",
-  "summary": "Plugins dans l'application Gemini sans contrôle admin dédié, drives partagés à un million d'éléments, fichiers HTML dans Drive et Sites, et comment encadrer les intégrations activées par les utilisateurs."
- },
- {
   "file": "2026-12-14.mp3",
   "date": "2026-12-14",
   "title": "14 décembre : le Gemini agent et ses minis",
@@ -102,5 +96,11 @@
   "date": "2026-12-17",
   "title": "17 décembre : à toi d'activer le Gemini agent",
   "summary": "Le Gemini agent arrive en opt-in pour les forfaits Business, agents en streaming dans Chat, GPT-6.3 Astra chez OpenAI, la passerelle d'agents et les conditions à poser avant d'activer."
+ },
+ {
+  "file": "2026-12-18.mp3",
+  "date": "2026-12-18",
+  "title": "18 décembre : tes journaux d'audit vers le SIEM",
+  "summary": "Export des journaux d'audit Workspace vers Cloud Logging en Enterprise Standard, Vids à partir d'un Doc, Markdown sur mobile, le terme SIEM et la traçabilité de l'IA."
  }
 ]
