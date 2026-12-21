@@ -74,12 +74,6 @@
   "published": "2026-12-03T12:20:00"
  },
  {
-  "file": "2026-12-14.mp3",
-  "date": "2026-12-14",
-  "title": "14 décembre : le Gemini agent et ses minis",
-  "summary": "Lancement mondial du Gemini agent, agents d'équipe avec leur propre compte, Claude et OpenAI au choix de l'admin, le registre d'agents et trois règles avant l'arrivée des minis."
- },
- {
   "file": "2026-12-15.mp3",
   "date": "2026-12-15",
   "title": "15 décembre : tester un agent avant de le lâcher",
@@ -102,5 +96,11 @@
   "date": "2026-12-18",
   "title": "18 décembre : tes journaux d'audit vers le SIEM",
   "summary": "Export des journaux d'audit Workspace vers Cloud Logging en Enterprise Standard, Vids à partir d'un Doc, Markdown sur mobile, le terme SIEM et la traçabilité de l'IA."
+ },
+ {
+  "file": "2026-12-21.mp3",
+  "date": "2026-12-21",
+  "title": "21 décembre : Gemini Helium débarque",
+  "summary": "Le nouveau modèle Gemini Helium arrive automatiquement dans Workspace, de nouveaux outils MCP et le contrôle des autorisations d'agents, la section Agents de Chat et la sélection automatique de modèle."
  }
 ]
