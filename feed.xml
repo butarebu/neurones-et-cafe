@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>22 décembre : Helium et l'e-mail piégé</title>
+      <description>Gemini Helium décrypté, ses chiffres de sécurité, l'injection de prompt indirecte et comment lire une fiche de modèle.</description>
+      <itunes:summary>Gemini Helium décrypté, ses chiffres de sécurité, l'injection de prompt indirecte et comment lire une fiche de modèle.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-22.mp3" length="709056" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>21 décembre : Gemini Helium débarque</title>
       <description>Le nouveau modèle Gemini Helium arrive automatiquement dans Workspace, de nouveaux outils MCP et le contrôle des autorisations d'agents, la section Agents de Chat et la sélection automatique de modèle.</description>
       <itunes:summary>Le nouveau modèle Gemini Helium arrive automatiquement dans Workspace, de nouveaux outils MCP et le contrôle des autorisations d'agents, la section Agents de Chat et la sélection automatique de modèle.</itunes:summary>
@@ -51,16 +61,6 @@
       <guid isPermaLink="false">neurones-et-cafe-2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
       <itunes:duration>1:56</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>15 décembre : tester un agent avant de le lâcher</title>
-      <description>Évaluation d'agents en bac à sable sur la plateforme Google, les échéances de la semaine, le terme eval et une porte de validation avant la mise en production.</description>
-      <itunes:summary>Évaluation d'agents en bac à sable sur la plateforme Google, les échéances de la semaine, le terme eval et une porte de validation avant la mise en production.</itunes:summary>
-      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-15.mp3" length="664128" type="audio/mpeg"/>
-      <guid isPermaLink="false">neurones-et-cafe-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
-      <itunes:duration>1:50</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
