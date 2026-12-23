@@ -74,12 +74,6 @@
   "published": "2026-12-03T12:20:00"
  },
  {
-  "file": "2026-12-16.mp3",
-  "date": "2026-12-16",
-  "title": "16 décembre : Antigravity activé par défaut",
-  "summary": "Antigravity arrive sur les comptes Workspace avec accès activé par défaut, validation étape par étape dans Workspace Studio, hub de découverte IA et le développement agentique."
- },
- {
   "file": "2026-12-17.mp3",
   "date": "2026-12-17",
   "title": "17 décembre : à toi d'activer le Gemini agent",
@@ -102,5 +96,11 @@
   "date": "2026-12-22",
   "title": "22 décembre : Helium et l'e-mail piégé",
   "summary": "Gemini Helium décrypté, ses chiffres de sécurité, l'injection de prompt indirecte et comment lire une fiche de modèle."
+ },
+ {
+  "file": "2026-12-23.mp3",
+  "date": "2026-12-23",
+  "title": "23 décembre : cinq décisions pour janvier",
+  "summary": "Journée sans annonce, la fenêtre de contexte expliquée, et cinq décisions de gouvernance IA à trancher à la rentrée."
  }
 ]
