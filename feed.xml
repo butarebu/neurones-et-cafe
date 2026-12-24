@@ -14,6 +14,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>24 décembre : l'agent est-il dans Vault ?</title>
+      <description>Vault et régions de données absents au lancement du Gemini agent Business, nouveaux modèles et hausse de prix chez Copilot, activations par défaut de janvier et l'eDiscovery expliquée.</description>
+      <itunes:summary>Vault et régions de données absents au lancement du Gemini agent Business, nouveaux modèles et hausse de prix chez Copilot, activations par défaut de janvier et l'eDiscovery expliquée.</itunes:summary>
+      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-24.mp3" length="672192" type="audio/mpeg"/>
+      <guid isPermaLink="false">neurones-et-cafe-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:duration>1:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>23 décembre : cinq décisions pour janvier</title>
       <description>Journée sans annonce, la fenêtre de contexte expliquée, et cinq décisions de gouvernance IA à trancher à la rentrée.</description>
       <itunes:summary>Journée sans annonce, la fenêtre de contexte expliquée, et cinq décisions de gouvernance IA à trancher à la rentrée.</itunes:summary>
@@ -51,16 +61,6 @@
       <guid isPermaLink="false">neurones-et-cafe-2026-12-18</guid>
       <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
       <itunes:duration>1:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>17 décembre : à toi d'activer le Gemini agent</title>
-      <description>Le Gemini agent arrive en opt-in pour les forfaits Business, agents en streaming dans Chat, GPT-6.3 Astra chez OpenAI, la passerelle d'agents et les conditions à poser avant d'activer.</description>
-      <itunes:summary>Le Gemini agent arrive en opt-in pour les forfaits Business, agents en streaming dans Chat, GPT-6.3 Astra chez OpenAI, la passerelle d'agents et les conditions à poser avant d'activer.</itunes:summary>
-      <enclosure url="https://butarebu.github.io/neurones-et-cafe/episodes/2026-12-17.mp3" length="700272" type="audio/mpeg"/>
-      <guid isPermaLink="false">neurones-et-cafe-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
-      <itunes:duration>1:56</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
